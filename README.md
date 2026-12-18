@@ -50,7 +50,7 @@ Click a card to see it full size.
 <tr>
   <td align="center" width="25%"><a href="cards/17-when-checks-fail.png"><img src="cards/17-when-checks-fail.png" alt="Card 17: When checks fail" width="100%"></a><br><sub>17. When checks fail</sub></td>
   <td align="center" width="25%"><a href="cards/18-seeing-my-usage.png"><img src="cards/18-seeing-my-usage.png" alt="Card 18: Seeing my usage" width="100%"></a><br><sub>18. Seeing my usage</sub></td>
-  <td align="center" width="25%"><a href="cards/19-the-setup-audits-itself.png"><img src="cards/19-the-setup-audits-itself.png" alt="Card 19: The setup audits itself" width="100%"></a><br><sub>19. The setup audits itself</sub></td>
+  <td align="center" width="25%"><a href="cards/19-looking-back.png"><img src="cards/19-looking-back.png" alt="Card 19: Looking back" width="100%"></a><br><sub>19. Looking back</sub></td>
   <td align="center" width="25%"><a href="cards/20-keeping-private-details-private.png"><img src="cards/20-keeping-private-details-private.png" alt="Card 20: Keeping private details private" width="100%"></a><br><sub>20. Keeping private details private</sub></td>
 </tr>
 <tr>
